@@ -1,0 +1,521 @@
+{
+  "variables": {
+    "$port": [
+      "0",
+      "99999",
+      "3307",
+      "3308"
+    ],
+    "$max_connections": [
+      "0",
+      "151",
+      "500",
+      "1000",
+      "NOT_A_NUMBER"
+    ],
+    "$back_log": [
+      "0",
+      "1",
+      "80",
+      "1000",
+      "NOT_A_NUMBER"
+    ],
+    "$table_open_cache": [
+      "0",
+      "400",
+      "2000",
+      "524288",
+      "NOT_A_NUMBER"
+    ],
+    "$max_allowed_packet": [
+      "0",
+      "1048576",
+      "16777216",
+      "1073741824",
+      "NOT_A_NUMBER"
+    ],
+    "$wait_timeout": [
+      "0",
+      "60",
+      "28800",
+      "31536000",
+      "NOT_A_NUMBER"
+    ],
+    "$connect_timeout": [
+      "0",
+      "2",
+      "10",
+      "31536000",
+      "NOT_A_NUMBER"
+    ],
+    "$thread_cache_size": [
+      "0",
+      "10",
+      "100"
+    ],
+    "$sort_buffer_size": [
+      "32767",
+      "32768",
+      "1048576",
+      "8388608",
+      "NOT_A_NUMBER"
+    ],
+    "$join_buffer_size": [
+      "127",
+      "128",
+      "262144",
+      "4294967168",
+      "NOT_A_NUMBER"
+    ],
+    "$tmp_table_size": [
+      "16383",
+      "16384",
+      "16777216",
+      "1073741824",
+      "NOT_A_NUMBER"
+    ],
+    "$max_heap_table_size": [
+      "16383",
+      "16384",
+      "16777216",
+      "1073741824",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_buffer_pool_size": [
+      "5242879",
+      "5242880",
+      "134217728",
+      "536870912",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_redo_log_capacity": [
+      "8388607",
+      "8388608",
+      "67108864",
+      "536870912",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_flush_log_at_trx_commit": [
+      "0",
+      "1",
+      "2",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_flush_method": [
+      "fsync",
+      "O_DIRECT",
+      "O_DIRECT_NO_FSYNC",
+      "-INVALID"
+    ],
+    "$innodb_file_per_table": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_io_capacity": [
+      "99",
+      "100",
+      "200",
+      "10000",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_io_capacity_max": [
+      "99",
+      "200",
+      "400",
+      "10000"
+    ],
+    "$innodb_read_io_threads": [
+      "0",
+      "1",
+      "4",
+      "64",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_write_io_threads": [
+      "0",
+      "1",
+      "4",
+      "64",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_doublewrite": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_checksum_algorithm": [
+      "crc32",
+      "innodb",
+      "none",
+      "-INVALID"
+    ],
+    "$innodb_adaptive_hash_index": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_strict_mode": [
+      "ON",
+      "OFF"
+    ],
+    "$binlog_format": [
+      "ROW",
+      "STATEMENT",
+      "MIXED",
+      "-INVALID"
+    ],
+    "$sync_binlog": [
+      "0",
+      "1",
+      "100"
+    ],
+    "$gtid_mode": [
+      "OFF",
+      "OFF_PERMISSIVE",
+      "ON_PERMISSIVE",
+      "ON",
+      "-INVALID"
+    ],
+    "$enforce_gtid_consistency": [
+      "OFF",
+      "ON",
+      "WARN",
+      "12345"
+    ],
+    "$binlog_expire_logs_seconds": [
+      "1",
+      "0",
+      "86400",
+      "2592000",
+      "NOT_A_NUMBER"
+    ],
+    "$general_log": [
+      "ON",
+      "OFF"
+    ],
+    "$slow_query_log": [
+      "ON",
+      "OFF"
+    ],
+    "$long_query_time": [
+      "0.001",
+      "0",
+      "NOT_A_NUMBER",
+      "10",
+      "NOT_A_NUMBER"
+    ],
+    "$log_error_verbosity": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "NOT_A_NUMBER"
+    ],
+    "$log_output": [
+      "FILE",
+      "TABLE",
+      "FILE,TABLE",
+      "NONE",
+      "-INVALID"
+    ],
+    "$sql_mode": [
+      "STRICT_TRANS_TABLES,NO_ENGINE_SUBSTITUTION",
+      "TRADITIONAL",
+      "",
+      "-INVALID_MODE"
+    ],
+    "$transaction_isolation": [
+      "READ-UNCOMMITTED",
+      "READ-COMMITTED",
+      "REPEATABLE-READ",
+      "SERIALIZABLE",
+      "-INVALID"
+    ],
+    "$autocommit": [
+      "ON",
+      "OFF"
+    ],
+    "$default_storage_engine": [
+      "InnoDB",
+      "DuckDB",
+      "MyISAM",
+      "-NO_SUCH_ENGINE"
+    ],
+    "$character_set_server": [
+      "utf8mb4",
+      "latin1",
+      "-no_such_charset"
+    ],
+    "$collation_server": [
+      "utf8mb4_0900_ai_ci",
+      "utf8mb4_general_ci",
+      "-no_such_collation"
+    ],
+    "$lower_case_table_names": [
+      "0",
+      "1",
+      "-3"
+    ],
+    "$performance_schema": [
+      "ON",
+      "OFF"
+    ],
+    "$secure_file_priv": [
+      "/tmp",
+      ""
+    ],
+    "$local_infile": [
+      "ON",
+      "OFF"
+    ],
+    "$skip_name_resolve": [
+      "ON",
+      "OFF"
+    ],
+    "$event_scheduler": [
+      "ON",
+      "OFF",
+      "DISABLED",
+      "-INVALID"
+    ],
+    "$duckdb_mode": [
+      "ON",
+      "OFF"
+    ],
+    "$force_innodb_to_duckdb": [
+      "ON",
+      "OFF"
+    ],
+    "$duckdb_memory_limit": [
+      "536870912",
+      "2147483648",
+      "8589934592",
+      "NOT_A_NUMBER"
+    ],
+    "$duckdb_threads": [
+      "0",
+      "2",
+      "16",
+      "NOT_A_NUMBER"
+    ],
+    "$duckdb_temp_directory": [
+      "/tmp/alisql_duckdb_tmp"
+    ]
+  }
+}
+---
+echo "=== AliSQL Test case $++ ==="
+
+# ---- Configuration ----
+PORT=$(( 22000 + $++ ))  # unique port per test case — avoids parallel-job collisions
+DATADIR=/tmp/alisql_datadir_${PORT}
+SOCKET=/tmp/alisql_${PORT}.sock
+MYSQLD=/path/to/alisql/bin/mysqld
+MYSQLADMIN=/path/to/alisql/bin/mysqladmin
+LOWER_CASE_TABLE_NAMES=$lower_case_table_names
+STARTUP_TIMEOUT=120
+POLL_INTERVAL=2
+
+# ---- wait_for_server <socket> <pid> <logfile> ----
+wait_for_server() {
+    local socket="$1"
+    local pid="$2"
+    local logfile="$3"
+    local elapsed=0
+
+    echo "Waiting for AliSQL (PID ${pid}) on socket ${socket} ..."
+    while [ ${elapsed} -lt ${STARTUP_TIMEOUT} ]; do
+        if ! kill -0 "${pid}" 2>/dev/null; then
+            echo "ERROR: AliSQL process ${pid} exited after ${elapsed}s."
+            echo "--- last 20 lines of ${logfile} ---"
+            tail -20 "${logfile}"
+            return 1
+        fi
+        if ${MYSQLADMIN} --no-defaults -uroot -S"${socket}" ping \
+               --connect-timeout=2 --silent 2>/dev/null; then
+            echo "Server ready after ${elapsed}s."
+            return 0
+        fi
+        sleep ${POLL_INTERVAL}
+        elapsed=$(( elapsed + POLL_INTERVAL ))
+    done
+    echo "ERROR: server did not become ready within ${STARTUP_TIMEOUT}s."
+    tail -20 "${logfile}"
+    return 1
+}
+
+# ---- Step 1: clean datadir ----
+rm -rf "${DATADIR}"
+mkdir -p "${DATADIR}"
+mkdir -p /tmp/alisql_duckdb_tmp
+
+# ---- Step 2: initialize datadir ----
+${MYSQLD} --no-defaults \
+  --initialize-insecure \
+  --datadir=${DATADIR} \
+  --lower-case-table-names=${LOWER_CASE_TABLE_NAMES} \
+  --user=mysql
+
+if [ $? -ne 0 ]; then
+    echo "ERROR: --initialize-insecure failed for test case $++. Skipping."
+    exit 1
+fi
+
+# ---- Step 3: first startup ----
+echo "--- Starting AliSQL server (first boot) ---"
+nohup ${MYSQLD} --no-defaults \
+  --datadir=${DATADIR} \
+  --port=$port \
+  --socket=${SOCKET} \
+  --core-file \
+  --max-connections=$max_connections \
+  --back-log=$back_log \
+  --table-open-cache=$table_open_cache \
+  --max-allowed-packet=$max_allowed_packet \
+  --wait-timeout=$wait_timeout \
+  --connect-timeout=$connect_timeout \
+  --thread-cache-size=$thread_cache_size \
+  --sort-buffer-size=$sort_buffer_size \
+  --join-buffer-size=$join_buffer_size \
+  --tmp-table-size=$tmp_table_size \
+  --max-heap-table-size=$max_heap_table_size \
+  --innodb-buffer-pool-size=$innodb_buffer_pool_size \
+  --innodb-redo-log-capacity=$innodb_redo_log_capacity \
+  --innodb-flush-log-at-trx-commit=$innodb_flush_log_at_trx_commit \
+  --innodb-flush-method=$innodb_flush_method \
+  --innodb-file-per-table=$innodb_file_per_table \
+  --innodb-io-capacity=$innodb_io_capacity \
+  --innodb-io-capacity-max=$innodb_io_capacity_max \
+  --innodb-read-io-threads=$innodb_read_io_threads \
+  --innodb-write-io-threads=$innodb_write_io_threads \
+  --innodb-doublewrite=$innodb_doublewrite \
+  --innodb-checksum-algorithm=$innodb_checksum_algorithm \
+  --innodb-adaptive-hash-index=$innodb_adaptive_hash_index \
+  --innodb-strict-mode=$innodb_strict_mode \
+  --log-bin=mysql-bin \
+  --binlog-format=$binlog_format \
+  --sync-binlog=$sync_binlog \
+  --gtid-mode=$gtid_mode \
+  --enforce-gtid-consistency=$enforce_gtid_consistency \
+  --binlog-expire-logs-seconds=$binlog_expire_logs_seconds \
+  --general-log=$general_log \
+  --slow-query-log=$slow_query_log \
+  --long-query-time=$long_query_time \
+  --log-error-verbosity=$log_error_verbosity \
+  --log-output=$log_output \
+  --sql-mode=$sql_mode \
+  --transaction-isolation=$transaction_isolation \
+  --autocommit=$autocommit \
+  --default-storage-engine=$default_storage_engine \
+  --character-set-server=$character_set_server \
+  --collation-server=$collation_server \
+  --lower-case-table-names=$lower_case_table_names \
+  --performance-schema=$performance_schema \
+  --secure-file-priv=$secure_file_priv \
+  --local-infile=$local_infile \
+  --skip-name-resolve=$skip_name_resolve \
+  --event-scheduler=$event_scheduler \
+  --duckdb-mode=$duckdb_mode \
+  --force-innodb-to-duckdb=$force_innodb_to_duckdb \
+  --duckdb-memory-limit=$duckdb_memory_limit \
+  --duckdb-threads=$duckdb_threads \
+  --duckdb-temp-directory=$duckdb_temp_directory \
+  > ${DATADIR}/alisql_first.log 2>&1 &
+
+MYSQLD_PID=$!
+echo "AliSQL started with PID ${MYSQLD_PID}"
+
+# ---- Step 4: wait until server is ready ----
+wait_for_server "${SOCKET}" "${MYSQLD_PID}" "${DATADIR}/alisql_first.log"
+READY=$?
+echo "Server ready status after first start: ${READY}"
+
+if [ ${READY} -ne 0 ]; then
+    echo "ERROR: AliSQL did not start cleanly for test case $++."
+    kill -9 ${MYSQLD_PID} 2>/dev/null
+    exit 1
+fi
+
+# ---- Step 5: kill -9 ----
+echo "--- Sending kill -9 to PID ${MYSQLD_PID} ---"
+kill -9 ${MYSQLD_PID}
+sleep 2
+
+# ---- Step 6: restart (crash recovery) ----
+echo "--- Restarting AliSQL (crash recovery) ---"
+nohup ${MYSQLD} --no-defaults \
+  --datadir=${DATADIR} \
+  --port=$port \
+  --socket=${SOCKET} \
+  --core-file \
+  --max-connections=$max_connections \
+  --back-log=$back_log \
+  --table-open-cache=$table_open_cache \
+  --max-allowed-packet=$max_allowed_packet \
+  --wait-timeout=$wait_timeout \
+  --connect-timeout=$connect_timeout \
+  --thread-cache-size=$thread_cache_size \
+  --sort-buffer-size=$sort_buffer_size \
+  --join-buffer-size=$join_buffer_size \
+  --tmp-table-size=$tmp_table_size \
+  --max-heap-table-size=$max_heap_table_size \
+  --innodb-buffer-pool-size=$innodb_buffer_pool_size \
+  --innodb-redo-log-capacity=$innodb_redo_log_capacity \
+  --innodb-flush-log-at-trx-commit=$innodb_flush_log_at_trx_commit \
+  --innodb-flush-method=$innodb_flush_method \
+  --innodb-file-per-table=$innodb_file_per_table \
+  --innodb-io-capacity=$innodb_io_capacity \
+  --innodb-io-capacity-max=$innodb_io_capacity_max \
+  --innodb-read-io-threads=$innodb_read_io_threads \
+  --innodb-write-io-threads=$innodb_write_io_threads \
+  --innodb-doublewrite=$innodb_doublewrite \
+  --innodb-checksum-algorithm=$innodb_checksum_algorithm \
+  --innodb-adaptive-hash-index=$innodb_adaptive_hash_index \
+  --innodb-strict-mode=$innodb_strict_mode \
+  --log-bin=mysql-bin \
+  --binlog-format=$binlog_format \
+  --sync-binlog=$sync_binlog \
+  --gtid-mode=$gtid_mode \
+  --enforce-gtid-consistency=$enforce_gtid_consistency \
+  --binlog-expire-logs-seconds=$binlog_expire_logs_seconds \
+  --general-log=$general_log \
+  --slow-query-log=$slow_query_log \
+  --long-query-time=$long_query_time \
+  --log-error-verbosity=$log_error_verbosity \
+  --log-output=$log_output \
+  --sql-mode=$sql_mode \
+  --transaction-isolation=$transaction_isolation \
+  --autocommit=$autocommit \
+  --default-storage-engine=$default_storage_engine \
+  --character-set-server=$character_set_server \
+  --collation-server=$collation_server \
+  --lower-case-table-names=$lower_case_table_names \
+  --performance-schema=$performance_schema \
+  --secure-file-priv=$secure_file_priv \
+  --local-infile=$local_infile \
+  --skip-name-resolve=$skip_name_resolve \
+  --event-scheduler=$event_scheduler \
+  --duckdb-mode=$duckdb_mode \
+  --force-innodb-to-duckdb=$force_innodb_to_duckdb \
+  --duckdb-memory-limit=$duckdb_memory_limit \
+  --duckdb-threads=$duckdb_threads \
+  --duckdb-temp-directory=$duckdb_temp_directory \
+  > ${DATADIR}/alisql_restart.log 2>&1 &
+
+MYSQLD_PID2=$!
+echo "AliSQL restarted with PID ${MYSQLD_PID2}"
+
+# ---- Step 7: wait until server has recovered ----
+wait_for_server "${SOCKET}" "${MYSQLD_PID2}" "${DATADIR}/alisql_restart.log"
+RECOVERY_READY=$?
+echo "Server ready status after crash recovery: ${RECOVERY_READY}"
+
+# ---- Step 8: clean shutdown ----
+${MYSQLADMIN} --no-defaults -uroot -S${SOCKET} shutdown
+sleep 2
+
+if [ ${RECOVERY_READY} -ne 0 ]; then
+    echo "ERROR: AliSQL did not recover cleanly for test case $++."
+    kill -9 ${MYSQLD_PID2} 2>/dev/null
+    exit 1
+fi
+
+echo "=== AliSQL Test case $++ complete ==="

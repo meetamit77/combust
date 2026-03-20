@@ -1,0 +1,933 @@
+{
+  "variables": {
+    "$port": [
+      "0",
+      "99999",
+      "3307",
+      "3308"
+    ],
+    "$max_connections": [
+      "0",
+      "151",
+      "500",
+      "1000",
+      "100000",
+      "NOT_A_NUMBER",
+      "NOT_A_NUMBER"
+    ],
+    "$back_log": [
+      "0",
+      "1",
+      "80",
+      "1000",
+      "65535",
+      "NOT_A_NUMBER",
+      "NOT_A_NUMBER"
+    ],
+    "$table_open_cache": [
+      "0",
+      "400",
+      "2000",
+      "10000",
+      "1048576",
+      "NOT_A_NUMBER"
+    ],
+    "$table_open_cache_instances": [
+      "1",
+      "8",
+      "16",
+      "NOT_A_NUMBER"
+    ],
+    "$open_files_limit": [
+      "1000",
+      "5000",
+      "65536",
+      "NOT_A_NUMBER"
+    ],
+    "$max_allowed_packet": [
+      "0",
+      "1048576",
+      "16777216",
+      "67108864",
+      "1073741824",
+      "NOT_A_NUMBER"
+    ],
+    "$net_buffer_length": [
+      "1024",
+      "16384",
+      "1048576",
+      "NOT_A_NUMBER"
+    ],
+    "$wait_timeout": [
+      "0",
+      "NOT_A_NUMBER",
+      "28800",
+      "86400",
+      "31536000",
+      "NOT_A_NUMBER"
+    ],
+    "$interactive_timeout": [
+      "1",
+      "28800",
+      "86400",
+      "31536000",
+      "NOT_A_NUMBER"
+    ],
+    "$connect_timeout": [
+      "0",
+      "2",
+      "10",
+      "31536000",
+      "NOT_A_NUMBER"
+    ],
+    "$net_read_timeout": [
+      "1",
+      "30",
+      "31536000",
+      "NOT_A_NUMBER"
+    ],
+    "$net_write_timeout": [
+      "1",
+      "60",
+      "31536000",
+      "NOT_A_NUMBER"
+    ],
+    "$thread_stack": [
+      "131072",
+      "1048576",
+      "4194304",
+      "NOT_A_NUMBER"
+    ],
+    "$thread_cache_size": [
+      "0",
+      "10",
+      "100",
+      "10000"
+    ],
+    "$max_heap_table_size": [
+      "16383",
+      "16384",
+      "16777216",
+      "1073741824",
+      "1844674407370954752",
+      "NOT_A_NUMBER"
+    ],
+    "$tmp_table_size": [
+      "16383",
+      "1024",
+      "16777216",
+      "1073741824",
+      "1844674407370954752",
+      "NOT_A_NUMBER",
+      "NOT_A_NUMBER"
+    ],
+    "$sort_buffer_size": [
+      "32767",
+      "32768",
+      "1048576",
+      "8388608",
+      "NOT_A_NUMBER"
+    ],
+    "$join_buffer_size": [
+      "127",
+      "128",
+      "262144",
+      "4294967168",
+      "NOT_A_NUMBER"
+    ],
+    "$read_buffer_size": [
+      "8192",
+      "131072",
+      "2147479552",
+      "NOT_A_NUMBER"
+    ],
+    "$read_rnd_buffer_size": [
+      "1",
+      "262144",
+      "2147483647",
+      "NOT_A_NUMBER"
+    ],
+    "$bulk_insert_buffer_size": [
+      "0",
+      "8388608",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$myisam_sort_buffer_size": [
+      "4096",
+      "8388608",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$key_buffer_size": [
+      "0",
+      "8388608",
+      "4294967168",
+      "NOT_A_NUMBER"
+    ],
+    "$binlog_cache_size": [
+      "4096",
+      "32768",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$binlog_stmt_cache_size": [
+      "4096",
+      "32768",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$sync_binlog": [
+      "0",
+      "1",
+      "100",
+      "4294967295"
+    ],
+    "$binlog_format": [
+      "ROW",
+      "STATEMENT",
+      "MIXED",
+      "-INVALID_FORMAT"
+    ],
+    "$binlog_row_image": [
+      "FULL",
+      "NOBLOB",
+      "MINIMAL",
+      "-INVALID"
+    ],
+    "$binlog_expire_logs_seconds": [
+      "1",
+      "0",
+      "86400",
+      "2592000",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$binlog_group_commit_sync_delay": [
+      "0",
+      "100",
+      "1000000",
+      "NOT_A_NUMBER"
+    ],
+    "$binlog_transaction_compression": [
+      "ON",
+      "OFF"
+    ],
+    "$binlog_transaction_compression_level_zstd": [
+      "1",
+      "3",
+      "22",
+      "NOT_A_NUMBER"
+    ],
+    "$gtid_mode": [
+      "OFF",
+      "OFF_PERMISSIVE",
+      "ON_PERMISSIVE",
+      "ON",
+      "-INVALID"
+    ],
+    "$enforce_gtid_consistency": [
+      "OFF",
+      "ON",
+      "WARN",
+      "12345"
+    ],
+    "$log_bin_trust_function_creators": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_buffer_pool_size": [
+      "5242879",
+      "5242880",
+      "134217728",
+      "1073741824",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_buffer_pool_instances": [
+      "1",
+      "4",
+      "8",
+      "64",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_buffer_pool_chunk_size": [
+      "1048576",
+      "134217728",
+      "2147483648",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_log_file_size": [
+      "4194304",
+      "50331648",
+      "268435456",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_redo_log_capacity": [
+      "8388607",
+      "8388608",
+      "67108864",
+      "536870912",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_flush_log_at_trx_commit": [
+      "0",
+      "1",
+      "2",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_flush_method": [
+      "fsync",
+      "O_DIRECT",
+      "O_DIRECT_NO_FSYNC",
+      "-INVALID_METHOD"
+    ],
+    "$innodb_file_per_table": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_open_files": [
+      "10",
+      "300",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_io_capacity": [
+      "99",
+      "100",
+      "200",
+      "100000",
+      "2000000000",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_io_capacity_max": [
+      "99",
+      "100",
+      "400",
+      "100000",
+      "2000000000"
+    ],
+    "$innodb_read_io_threads": [
+      "0",
+      "1",
+      "4",
+      "64",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_write_io_threads": [
+      "0",
+      "1",
+      "4",
+      "64",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_purge_threads": [
+      "1",
+      "4",
+      "32",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_thread_concurrency": [
+      "0",
+      "8",
+      "64",
+      "1000",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_lock_wait_timeout": [
+      "1",
+      "50",
+      "100000000",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_rollback_on_timeout": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_autoinc_lock_mode": [
+      "0",
+      "1",
+      "2",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_checksum_algorithm": [
+      "innodb",
+      "crc32",
+      "none",
+      "strict_crc32",
+      "-INVALID"
+    ],
+    "$innodb_doublewrite": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_page_size": [
+      "4096",
+      "8192",
+      "16384",
+      "32768",
+      "65536",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_sort_buffer_size": [
+      "65536",
+      "1048576",
+      "67108864",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_online_alter_log_max_size": [
+      "65536",
+      "134217728",
+      "2147483647",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_stats_persistent": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_stats_auto_recalc": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_stats_persistent_sample_pages": [
+      "1",
+      "20",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_change_buffering": [
+      "none",
+      "inserts",
+      "deletes",
+      "changes",
+      "purges",
+      "all",
+      "-INVALID"
+    ],
+    "$innodb_change_buffer_max_size": [
+      "0",
+      "25",
+      "50",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_spin_wait_delay": [
+      "0",
+      "6",
+      "1000",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_max_dirty_pages_pct": [
+      "0",
+      "90",
+      "99.99",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_max_dirty_pages_pct_lwm": [
+      "0",
+      "10",
+      "99.99",
+      "NOT_A_NUMBER"
+    ],
+    "$innodb_adaptive_flushing": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_adaptive_hash_index": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_numa_interleave": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_strict_mode": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_table_locks": [
+      "ON",
+      "OFF"
+    ],
+    "$innodb_use_native_aio": [
+      "ON",
+      "OFF"
+    ],
+    "$general_log": [
+      "ON",
+      "OFF"
+    ],
+    "$slow_query_log": [
+      "ON",
+      "OFF"
+    ],
+    "$long_query_time": [
+      "0.001",
+      "0",
+      "NOT_A_NUMBER",
+      "10",
+      "3600",
+      "NOT_A_NUMBER"
+    ],
+    "$log_queries_not_using_indexes": [
+      "ON",
+      "OFF"
+    ],
+    "$log_slow_admin_statements": [
+      "ON",
+      "OFF"
+    ],
+    "$log_output": [
+      "FILE",
+      "TABLE",
+      "FILE,TABLE",
+      "NONE",
+      "-INVALID"
+    ],
+    "$log_error_verbosity": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "NOT_A_NUMBER"
+    ],
+    "$sql_mode": [
+      "STRICT_TRANS_TABLES,NO_ENGINE_SUBSTITUTION",
+      "TRADITIONAL",
+      "",
+      "NO_ENGINE_SUBSTITUTION",
+      "-INVALID_MODE"
+    ],
+    "$transaction_isolation": [
+      "READ-UNCOMMITTED",
+      "READ-COMMITTED",
+      "REPEATABLE-READ",
+      "SERIALIZABLE",
+      "-INVALID"
+    ],
+    "$autocommit": [
+      "ON",
+      "OFF"
+    ],
+    "$default_storage_engine": [
+      "InnoDB",
+      "MyISAM",
+      "MEMORY",
+      "-NO_SUCH_ENGINE"
+    ],
+    "$default_tmp_storage_engine": [
+      "InnoDB",
+      "MyISAM",
+      "MEMORY",
+      "-NO_SUCH_ENGINE"
+    ],
+    "$max_error_count": [
+      "0",
+      "64",
+      "65535",
+      "NOT_A_NUMBER"
+    ],
+    "$auto_increment_increment": [
+      "1",
+      "2",
+      "65535",
+      "NOT_A_NUMBER"
+    ],
+    "$auto_increment_offset": [
+      "1",
+      "5",
+      "65535",
+      "NOT_A_NUMBER"
+    ],
+    "$event_scheduler": [
+      "ON",
+      "OFF",
+      "DISABLED",
+      "-INVALID"
+    ],
+    "$character_set_server": [
+      "utf8mb4",
+      "latin1",
+      "utf8mb3",
+      "-no_such_charset"
+    ],
+    "$collation_server": [
+      "utf8mb4_0900_ai_ci",
+      "utf8mb4_general_ci",
+      "latin1_swedish_ci",
+      "-no_such_collation"
+    ],
+    "$lower_case_table_names": [
+      "0",
+      "1",
+      "2",
+      "-3"
+    ],
+    "$secure_file_priv": [
+      "/tmp",
+      "",
+      "-/nonexistent_path_xyz"
+    ],
+    "$local_infile": [
+      "ON",
+      "OFF"
+    ],
+    "$skip_name_resolve": [
+      "ON",
+      "OFF"
+    ],
+    "$max_connect_errors": [
+      "1",
+      "100",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ],
+    "$performance_schema": [
+      "ON",
+      "OFF"
+    ],
+    "$optimizer_switch": [
+      "hypergraph_optimizer=on",
+      "hypergraph_optimizer=off"
+    ],
+    "$optimizer_prune_level": [
+      "0",
+      "1",
+      "NOT_A_NUMBER"
+    ],
+    "$optimizer_search_depth": [
+      "0",
+      "5",
+      "62",
+      "NOT_A_NUMBER"
+    ],
+    "$eq_range_index_dive_limit": [
+      "0",
+      "200",
+      "4294967295",
+      "NOT_A_NUMBER"
+    ]
+  }
+}
+---
+echo "=== Test case $++ ==="
+
+# ---- Configuration ----
+PORT=$(( 20000 + $++ ))  # unique port per test case — avoids parallel-job collisions
+DATADIR=/tmp/datadir_${PORT}
+SOCKET=/tmp/mysql_${PORT}.sock
+MYSQLD=/path/to/mysql/bin/mysqld
+MYSQLADMIN=/path/to/mysql/bin/mysqladmin
+LOWER_CASE_TABLE_NAMES=$lower_case_table_names
+STARTUP_TIMEOUT=120    # max seconds to wait for server to become ready
+POLL_INTERVAL=2        # seconds between readiness checks
+
+# ---- wait_for_server <socket> <pid> <logfile> ----
+# Polls mysqladmin ping every POLL_INTERVAL seconds.
+# Returns 0 when the server is ready, 1 if it never came up within
+# STARTUP_TIMEOUT seconds or if the mysqld process died early.
+wait_for_server() {
+    local socket="$1"
+    local pid="$2"
+    local logfile="$3"
+    local elapsed=0
+
+    echo "Waiting for mysqld (PID ${pid}) on socket ${socket} ..."
+    while [ ${elapsed} -lt ${STARTUP_TIMEOUT} ]; do
+        # Bail out immediately if the process is already gone
+        if ! kill -0 "${pid}" 2>/dev/null; then
+            echo "ERROR: mysqld process ${pid} exited unexpectedly after ${elapsed}s."
+            echo "--- last 20 lines of ${logfile} ---"
+            tail -20 "${logfile}"
+            return 1
+        fi
+
+        if ${MYSQLADMIN} --no-defaults -uroot -S"${socket}" ping \
+               --connect-timeout=2 --silent 2>/dev/null; then
+            echo "Server ready after ${elapsed}s."
+            return 0
+        fi
+
+        sleep ${POLL_INTERVAL}
+        elapsed=$(( elapsed + POLL_INTERVAL ))
+    done
+
+    echo "ERROR: server did not become ready within ${STARTUP_TIMEOUT}s."
+    echo "--- last 20 lines of ${logfile} ---"
+    tail -20 "${logfile}"
+    return 1
+}
+
+# ---- Step 1: clean datadir ----
+rm -rf "${DATADIR}"
+mkdir -p "${DATADIR}"
+
+# ---- Step 2: initialize datadir ----
+${MYSQLD} --no-defaults \
+  --initialize-insecure \
+  --datadir=${DATADIR} \
+  --lower-case-table-names=${LOWER_CASE_TABLE_NAMES} \
+  --user=mysql
+
+if [ $? -ne 0 ]; then
+    echo "ERROR: --initialize-insecure failed for test case $++. Skipping."
+    exit 1
+fi
+
+# ---- Step 3: first startup ----
+echo "--- Starting server (first boot) ---"
+nohup ${MYSQLD} --no-defaults \
+  --datadir=${DATADIR} \
+  --port=$port \
+  --socket=${SOCKET} \
+  --core-file \
+  --max-connections=$max_connections \
+  --back-log=$back_log \
+  --table-open-cache=$table_open_cache \
+  --table-open-cache-instances=$table_open_cache_instances \
+  --open-files-limit=$open_files_limit \
+  --max-allowed-packet=$max_allowed_packet \
+  --net-buffer-length=$net_buffer_length \
+  --wait-timeout=$wait_timeout \
+  --interactive-timeout=$interactive_timeout \
+  --connect-timeout=$connect_timeout \
+  --net-read-timeout=$net_read_timeout \
+  --net-write-timeout=$net_write_timeout \
+  --thread-stack=$thread_stack \
+  --thread-cache-size=$thread_cache_size \
+  --max-heap-table-size=$max_heap_table_size \
+  --tmp-table-size=$tmp_table_size \
+  --sort-buffer-size=$sort_buffer_size \
+  --join-buffer-size=$join_buffer_size \
+  --read-buffer-size=$read_buffer_size \
+  --read-rnd-buffer-size=$read_rnd_buffer_size \
+  --bulk-insert-buffer-size=$bulk_insert_buffer_size \
+  --key-buffer-size=$key_buffer_size \
+  --myisam-sort-buffer-size=$myisam_sort_buffer_size \
+  --innodb-log-file-size=$innodb_log_file_size \
+  --innodb-page-size=$innodb_page_size \
+  --innodb-numa-interleave=$innodb_numa_interleave \
+  --log-bin=mysql-bin \
+  --binlog-cache-size=$binlog_cache_size \
+  --binlog-stmt-cache-size=$binlog_stmt_cache_size \
+  --sync-binlog=$sync_binlog \
+  --binlog-format=$binlog_format \
+  --binlog-row-image=$binlog_row_image \
+  --binlog-expire-logs-seconds=$binlog_expire_logs_seconds \
+  --binlog-group-commit-sync-delay=$binlog_group_commit_sync_delay \
+  --binlog-transaction-compression=$binlog_transaction_compression \
+  --binlog-transaction-compression-level-zstd=$binlog_transaction_compression_level_zstd \
+  --gtid-mode=$gtid_mode \
+  --enforce-gtid-consistency=$enforce_gtid_consistency \
+  --log-bin-trust-function-creators=$log_bin_trust_function_creators \
+  --innodb-buffer-pool-size=$innodb_buffer_pool_size \
+  --innodb-buffer-pool-instances=$innodb_buffer_pool_instances \
+  --innodb-buffer-pool-chunk-size=$innodb_buffer_pool_chunk_size \
+  --innodb-redo-log-capacity=$innodb_redo_log_capacity \
+  --innodb-flush-log-at-trx-commit=$innodb_flush_log_at_trx_commit \
+  --innodb-flush-method=$innodb_flush_method \
+  --innodb-file-per-table=$innodb_file_per_table \
+  --innodb-open-files=$innodb_open_files \
+  --innodb-io-capacity=$innodb_io_capacity \
+  --innodb-io-capacity-max=$innodb_io_capacity_max \
+  --innodb-read-io-threads=$innodb_read_io_threads \
+  --innodb-write-io-threads=$innodb_write_io_threads \
+  --innodb-purge-threads=$innodb_purge_threads \
+  --innodb-thread-concurrency=$innodb_thread_concurrency \
+  --innodb-lock-wait-timeout=$innodb_lock_wait_timeout \
+  --innodb-rollback-on-timeout=$innodb_rollback_on_timeout \
+  --innodb-autoinc-lock-mode=$innodb_autoinc_lock_mode \
+  --innodb-checksum-algorithm=$innodb_checksum_algorithm \
+  --innodb-doublewrite=$innodb_doublewrite \
+  --innodb-sort-buffer-size=$innodb_sort_buffer_size \
+  --innodb-online-alter-log-max-size=$innodb_online_alter_log_max_size \
+  --innodb-stats-persistent=$innodb_stats_persistent \
+  --innodb-stats-auto-recalc=$innodb_stats_auto_recalc \
+  --innodb-stats-persistent-sample-pages=$innodb_stats_persistent_sample_pages \
+  --innodb-change-buffering=$innodb_change_buffering \
+  --innodb-change-buffer-max-size=$innodb_change_buffer_max_size \
+  --innodb-spin-wait-delay=$innodb_spin_wait_delay \
+  --innodb-max-dirty-pages-pct=$innodb_max_dirty_pages_pct \
+  --innodb-max-dirty-pages-pct-lwm=$innodb_max_dirty_pages_pct_lwm \
+  --innodb-adaptive-flushing=$innodb_adaptive_flushing \
+  --innodb-adaptive-hash-index=$innodb_adaptive_hash_index \
+  --innodb-strict-mode=$innodb_strict_mode \
+  --innodb-table-locks=$innodb_table_locks \
+  --innodb-use-native-aio=$innodb_use_native_aio \
+  --general-log=$general_log \
+  --slow-query-log=$slow_query_log \
+  --long-query-time=$long_query_time \
+  --log-queries-not-using-indexes=$log_queries_not_using_indexes \
+  --log-slow-admin-statements=$log_slow_admin_statements \
+  --log-output=$log_output \
+  --log-error-verbosity=$log_error_verbosity \
+  --sql-mode=$sql_mode \
+  --transaction-isolation=$transaction_isolation \
+  --autocommit=$autocommit \
+  --default-storage-engine=$default_storage_engine \
+  --default-tmp-storage-engine=$default_tmp_storage_engine \
+  --max-error-count=$max_error_count \
+  --auto-increment-increment=$auto_increment_increment \
+  --auto-increment-offset=$auto_increment_offset \
+  --event-scheduler=$event_scheduler \
+  --character-set-server=$character_set_server \
+  --collation-server=$collation_server \
+  --lower-case-table-names=$lower_case_table_names \
+  --secure-file-priv=$secure_file_priv \
+  --local-infile=$local_infile \
+  --skip-name-resolve=$skip_name_resolve \
+  --max-connect-errors=$max_connect_errors \
+  --performance-schema=$performance_schema \
+  --optimizer-switch=$optimizer_switch \
+  --optimizer-prune-level=$optimizer_prune_level \
+  --optimizer-search-depth=$optimizer_search_depth \
+  --eq-range-index-dive-limit=$eq_range_index_dive_limit \
+  > ${DATADIR}/mysqld_first.log 2>&1 &
+
+MYSQLD_PID=$!
+echo "mysqld started with PID ${MYSQLD_PID}"
+
+# ---- Step 4: wait until server is ready ----
+wait_for_server "${SOCKET}" "${MYSQLD_PID}" "${DATADIR}/mysqld_first.log"
+READY=$?
+echo "Server ready status after first start: ${READY}"
+
+if [ ${READY} -ne 0 ]; then
+    echo "ERROR: Server did not start cleanly for test case $++. Aborting."
+    kill -9 ${MYSQLD_PID} 2>/dev/null
+    exit 1
+fi
+
+# ---- Step 5: kill -9 ----
+echo "--- Sending kill -9 to PID ${MYSQLD_PID} ---"
+kill -9 ${MYSQLD_PID}
+# Give the OS a moment to release the socket and port
+sleep 2
+
+# ---- Step 6: restart (crash recovery) ----
+echo "--- Restarting server (crash recovery) ---"
+nohup ${MYSQLD} --no-defaults \
+  --datadir=${DATADIR} \
+  --port=$port \
+  --socket=${SOCKET} \
+  --core-file \
+  --max-connections=$max_connections \
+  --back-log=$back_log \
+  --table-open-cache=$table_open_cache \
+  --table-open-cache-instances=$table_open_cache_instances \
+  --open-files-limit=$open_files_limit \
+  --max-allowed-packet=$max_allowed_packet \
+  --net-buffer-length=$net_buffer_length \
+  --wait-timeout=$wait_timeout \
+  --interactive-timeout=$interactive_timeout \
+  --connect-timeout=$connect_timeout \
+  --net-read-timeout=$net_read_timeout \
+  --net-write-timeout=$net_write_timeout \
+  --thread-stack=$thread_stack \
+  --thread-cache-size=$thread_cache_size \
+  --max-heap-table-size=$max_heap_table_size \
+  --tmp-table-size=$tmp_table_size \
+  --sort-buffer-size=$sort_buffer_size \
+  --join-buffer-size=$join_buffer_size \
+  --read-buffer-size=$read_buffer_size \
+  --read-rnd-buffer-size=$read_rnd_buffer_size \
+  --bulk-insert-buffer-size=$bulk_insert_buffer_size \
+  --key-buffer-size=$key_buffer_size \
+  --myisam-sort-buffer-size=$myisam_sort_buffer_size \
+  --innodb-log-file-size=$innodb_log_file_size \
+  --innodb-page-size=$innodb_page_size \
+  --innodb-numa-interleave=$innodb_numa_interleave \
+  --log-bin=mysql-bin \
+  --binlog-cache-size=$binlog_cache_size \
+  --binlog-stmt-cache-size=$binlog_stmt_cache_size \
+  --sync-binlog=$sync_binlog \
+  --binlog-format=$binlog_format \
+  --binlog-row-image=$binlog_row_image \
+  --binlog-expire-logs-seconds=$binlog_expire_logs_seconds \
+  --binlog-group-commit-sync-delay=$binlog_group_commit_sync_delay \
+  --binlog-transaction-compression=$binlog_transaction_compression \
+  --binlog-transaction-compression-level-zstd=$binlog_transaction_compression_level_zstd \
+  --gtid-mode=$gtid_mode \
+  --enforce-gtid-consistency=$enforce_gtid_consistency \
+  --log-bin-trust-function-creators=$log_bin_trust_function_creators \
+  --innodb-buffer-pool-size=$innodb_buffer_pool_size \
+  --innodb-buffer-pool-instances=$innodb_buffer_pool_instances \
+  --innodb-buffer-pool-chunk-size=$innodb_buffer_pool_chunk_size \
+  --innodb-redo-log-capacity=$innodb_redo_log_capacity \
+  --innodb-flush-log-at-trx-commit=$innodb_flush_log_at_trx_commit \
+  --innodb-flush-method=$innodb_flush_method \
+  --innodb-file-per-table=$innodb_file_per_table \
+  --innodb-open-files=$innodb_open_files \
+  --innodb-io-capacity=$innodb_io_capacity \
+  --innodb-io-capacity-max=$innodb_io_capacity_max \
+  --innodb-read-io-threads=$innodb_read_io_threads \
+  --innodb-write-io-threads=$innodb_write_io_threads \
+  --innodb-purge-threads=$innodb_purge_threads \
+  --innodb-thread-concurrency=$innodb_thread_concurrency \
+  --innodb-lock-wait-timeout=$innodb_lock_wait_timeout \
+  --innodb-rollback-on-timeout=$innodb_rollback_on_timeout \
+  --innodb-autoinc-lock-mode=$innodb_autoinc_lock_mode \
+  --innodb-checksum-algorithm=$innodb_checksum_algorithm \
+  --innodb-doublewrite=$innodb_doublewrite \
+  --innodb-sort-buffer-size=$innodb_sort_buffer_size \
+  --innodb-online-alter-log-max-size=$innodb_online_alter_log_max_size \
+  --innodb-stats-persistent=$innodb_stats_persistent \
+  --innodb-stats-auto-recalc=$innodb_stats_auto_recalc \
+  --innodb-stats-persistent-sample-pages=$innodb_stats_persistent_sample_pages \
+  --innodb-change-buffering=$innodb_change_buffering \
+  --innodb-change-buffer-max-size=$innodb_change_buffer_max_size \
+  --innodb-spin-wait-delay=$innodb_spin_wait_delay \
+  --innodb-max-dirty-pages-pct=$innodb_max_dirty_pages_pct \
+  --innodb-max-dirty-pages-pct-lwm=$innodb_max_dirty_pages_pct_lwm \
+  --innodb-adaptive-flushing=$innodb_adaptive_flushing \
+  --innodb-adaptive-hash-index=$innodb_adaptive_hash_index \
+  --innodb-strict-mode=$innodb_strict_mode \
+  --innodb-table-locks=$innodb_table_locks \
+  --innodb-use-native-aio=$innodb_use_native_aio \
+  --general-log=$general_log \
+  --slow-query-log=$slow_query_log \
+  --long-query-time=$long_query_time \
+  --log-queries-not-using-indexes=$log_queries_not_using_indexes \
+  --log-slow-admin-statements=$log_slow_admin_statements \
+  --log-output=$log_output \
+  --log-error-verbosity=$log_error_verbosity \
+  --sql-mode=$sql_mode \
+  --transaction-isolation=$transaction_isolation \
+  --autocommit=$autocommit \
+  --default-storage-engine=$default_storage_engine \
+  --default-tmp-storage-engine=$default_tmp_storage_engine \
+  --max-error-count=$max_error_count \
+  --auto-increment-increment=$auto_increment_increment \
+  --auto-increment-offset=$auto_increment_offset \
+  --event-scheduler=$event_scheduler \
+  --character-set-server=$character_set_server \
+  --collation-server=$collation_server \
+  --lower-case-table-names=$lower_case_table_names \
+  --secure-file-priv=$secure_file_priv \
+  --local-infile=$local_infile \
+  --skip-name-resolve=$skip_name_resolve \
+  --max-connect-errors=$max_connect_errors \
+  --performance-schema=$performance_schema \
+  --optimizer-switch=$optimizer_switch \
+  --optimizer-prune-level=$optimizer_prune_level \
+  --optimizer-search-depth=$optimizer_search_depth \
+  --eq-range-index-dive-limit=$eq_range_index_dive_limit \
+  > ${DATADIR}/mysqld_restart.log 2>&1 &
+
+MYSQLD_PID2=$!
+echo "mysqld restarted with PID ${MYSQLD_PID2}"
+
+# ---- Step 7: wait until server has recovered ----
+wait_for_server "${SOCKET}" "${MYSQLD_PID2}" "${DATADIR}/mysqld_restart.log"
+RECOVERY_READY=$?
+echo "Server ready status after crash recovery: ${RECOVERY_READY}"
+
+# ---- Step 8: clean shutdown ----
+${MYSQLADMIN} --no-defaults -uroot -S${SOCKET} shutdown
+sleep 2
+
+if [ ${RECOVERY_READY} -ne 0 ]; then
+    echo "ERROR: Server did not recover cleanly for test case $++."
+    kill -9 ${MYSQLD_PID2} 2>/dev/null
+    exit 1
+fi
+
+echo "=== Test case $++ complete ==="

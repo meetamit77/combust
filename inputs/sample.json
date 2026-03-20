@@ -1,0 +1,19 @@
+{
+  "variables": {
+    "$enf-gtid": ["ON", "OFF"],
+    "$gtid-md":  ["ON", "OFF"],
+    "$hg":       ["hypergraph_optimizer=on", "hypergraph_optimizer=off"],
+    "$local_in": ["ON", "OFF"],
+    "$sec-file": [""]
+  }
+}
+---
+echo "testcase$++"
+
+nohup /path/to/mysql/bin/mysqld --no-defaults --datadir=/tmp/mysql_data --port=21000 --socket=/tmp/mysql_21000.sock --secure-file-priv=$sec-file --core-file --general-log --sql_mode= --optimizer_switch=$hg --gtid-mode=$gtid-md --enforce-gtid-consistency > mysqld.log &
+
+sleep 20
+
+nohup /path/to/mysql/bin/mysqladmin --no-defaults -uroot -S/tmp/mysql_21000.sock shutdown &
+
+sleep 5
